@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Creator Studio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#101323;color:white}
+header{padding:25px 18px;text-align:center;background:#191e35}
+header h1{color:#8d83ff;margin:0}
+header p{color:#c5c5d5}
+main{padding:20px;max-width:850px;margin:auto}
+h2{margin:25px 0 15px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:#202640;padding:20px 12px;border-radius:15px;text-align:center;border:1px solid #343b5b}
+.card span{font-size:30px}
+.card h3{font-size:15px;margin:12px 0 5px}
+.card p{font-size:12px;color:#b9bfd4}
+button{background:#7567ff;color:white;border:0;border-radius:9px;padding:11px 18px;font-size:14px}
+footer{text-align:center;color:#9298ad;padding:25px;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<h1>✨ AI Creator Studio</h1>
+<p>তোমার সৃজনশীলতার AI সহকারী</p>
+</header>
+<main>
+<h2>🚀 AI Tools</h2>
+<div class="grid">
+<div class="card"><span>🎨</span><h3>AI Image Generator</h3><p>তৈরি করো সুন্দর ছবি</p><button>Open</button></div>
+<div class="card"><span>🎬</span><h3>AI Video Generator</h3><p>তৈরি করো ভিডিও</p><button>Open</button></div>
+<div class="card"><span>🎙️</span><h3>AI Voice Generator</h3><p>লেখা থেকে ভয়েস</p><button>Open</button></div>
+<div class="card"><span>🎵</span><h3>AI Audio Generator</h3><p>তৈরি করো অডিও</p><button>Open</button></div>
+<div class="card"><span>✍️</span><h3>AI Script Writer</h3><p>লিখে নাও স্ক্রিপ্ট</p><button>Open</button></div>
+<div class="card"><span>💬</span><h3>Auto Captions</h3><p>ভিডিওতে ক্যাপশন</p><button>Open</button></div>
+<div class="card"><span>⚡</span><h3>One-Click Video Maker</h3><p>সহজে ভিডিও তৈরি</p><button>Open</button></div>
+<div class="card"><span>🖼️</span><h3>Image to Video</h3><p>ছবি থেকে ভিডিও</p><button>Open</button></div>
+</div>
+</main>
+<footer>© 2026 AI Creator Studio</footer>
+</body>
+</html>
